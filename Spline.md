@@ -22,7 +22,7 @@ De primære implementeringsveje er:
 
 * **Kode-eksport** til React eller et tilpasset web-stack.
 
-* ** Native mobilintegration** til iOS (SwiftUI / Xcode) og Android (Jetpack Compose / APK).
+* **Native mobilintegration** til iOS (SwiftUI / Xcode) og Android (Jetpack Compose / APK).
 
 ## 5. Hvilke hosting-muligheder er der i forbindelse med systemet?
 
