@@ -37,3 +37,14 @@ Ja, Rive stiller et bredt udvalg af open-source, MIT-licenserede runtimes og bib
 * **Desktop & Spilmotorer:** macOS, Windows, Linux, Unity, Unreal Engine og C++ applikationer.
 
 * **Embedded & Konsoller:** PlayStation 5, Xbox, Nintendo Switch, Smart-TVs (Apple TV) samt biler/infotainment-skærme.
+
+## 5. Hvilke hosting muligheder er der i forbindelse med systemet?
+Da Rive-animationer eksporteres som statiske .riv-filer og afvikles i browseren via klient-side JavaScript/WASM:
+
+* **Statisk Webhosting:** .riv-filen og dine HTML/JS-filer kan hostes frit på GitHub Pages, Vercel, Netlify, Cloudflare Pages, Firebase Hosting eller Amazon S3.
+
+*  **Rive Cloud & Community:** Man kan uploade og hoste sine aktiver på Rive Cloud eller hente community assets direkte fra Rive Marketplace via offentlige URL'er.
+
+*  **Ingen licensgebyrer:** Rives runtimes er udgivet under MIT-licensen uden krav om royalty eller runtime-gebyrer.
+
+kilde: https://rive.app/
