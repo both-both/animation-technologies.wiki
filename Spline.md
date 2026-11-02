@@ -24,7 +24,7 @@ De primære implementeringsveje er:
 
 * ** Native mobilintegration** til iOS (SwiftUI / Xcode) og Android (Jetpack Compose / APK).
 
-### Hvilke hosting-muligheder er der i forbindelse med systemet?
+## 5. Hvilke hosting-muligheder er der i forbindelse med systemet?
 
 * Du kan lade Spline hoste scenen og indlejre den via et publiceret link/embed.
 
