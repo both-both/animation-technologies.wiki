@@ -3,6 +3,8 @@
 
 * På mobile platforme benyttes native renderere via Metal på Apple/iOS og Vulkan på Android.
 
+og det er basseret på Three.js
+
 ## 2. Hvordan implementeres det i DOM'en?
 * Det implementeres i webmiljøer ved at indlejre en viewer (embed viewer), integrere det i React, eller ved at eksportere koden til dit eget web-stack.
 
