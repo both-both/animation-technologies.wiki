@@ -37,3 +37,5 @@ og et klar-til-brug **Web Player**-værktøj.
 * **Cloud Workspace / DAM (Digital Asset Management):** Centraliseret cloud-lagring til at administrere, forhåndsvise og dele animationsaktiver i teams.
 
 * **Community Library:** Hosting og adgang til over 800.000+ gratis og premium ready-to-use animationer, der kan indlejres direkte.
+
+Kilde: lottiefiles.com/
