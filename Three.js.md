@@ -6,7 +6,9 @@ Three.js bygger på browserens lavniveau web-grafik-API'er:
 
 ## 2. Hvordan implementeres det i DOM'en?
 Three.js renderer al grafik inde i et HTML5 <canvas>-element. Det tilknyttes DOM'en på en af to måder:
+
 **1. Automatisk oprettelse:** Rendereren opretter selv sit eget canvas-element (renderer.domElement), som du indsætter i DOM'en via JavaScript (f.eks. document.body.appendChild(renderer.domElement)).
+
 **2. Eksisterende Canvas:** Du kan sende et eksisterende <canvas id="myCanvas"></canvas> fra din HTML direkte ind i rendereren: new THREE.WebGLRenderer({ canvas: document.getElementById('myCanvas') }).
 
 ## 3. Er der et API eller Library, der kan hjælpe implementeringen?
@@ -15,7 +17,9 @@ Ja, der findes et stærkt økosystem af hjælpebiblioteker og moduler:
 * **React Three Fiber (R3F):** En populær React-renderer, der lader dig bygge Three.js-scener deklarativt som React-komponenter (<Canvas>, <mesh>, osv.).
 
 * **Drei:** En omfattende samling af færdige helpers og kontroller til React Three Fiber (kameraer, tekst-effekter, loaders).
-lil-gui / dat.gui: Grafiske kontrolpaneler til hurtig prototyping og justering af lys, materialer og parametre i realtid.
+
+* **lil-gui / dat.gui:** Grafiske kontrolpaneler til hurtig prototyping og justering af lys, materialer og parametre i realtid.
+
 * **Postprocessing:** Biblioteker til visuelle effekter som bloom, depth-of-field og motion blur.
 Three.js Addons: Indbyggede moduler fra Three.js såsom OrbitControls (kamerastyring) og GLTFLoader (import af 3D-filer som .gltf / .glb).
 
