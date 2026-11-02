@@ -26,6 +26,6 @@ De primære implementeringsveje er:
 
 ## 5. Hvilke hosting-muligheder er der i forbindelse med systemet?
 
-* Du kan lade Spline hoste scenen og indlejre den via et publiceret link/embed.
+* Du kan lade **Spline hoste scenen** og indlejre den via et publiceret link/embed.
 
-* Du kan eksportere koden og selv hoste den på dit eget web-stack eller en valgfri hostingplatform (som f.eks. GitHub Pages).
+* Du kan **eksportere koden og selv hoste** den på dit eget web-stack eller en valgfri hostingplatform (som f.eks. GitHub Pages).
